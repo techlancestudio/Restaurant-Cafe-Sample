@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070504;
+  --foreground: #f7f2ea;
+
+  --surface: rgba(255, 250, 242, 0.06);
+  --surface-strong: rgba(255, 250, 242, 0.1);
+  --stroke: rgba(255, 250, 242, 0.14);
+  --stroke-strong: rgba(255, 250, 242, 0.22);
+
+  --muted: rgba(247, 242, 234, 0.78);
+  --muted-2: rgba(247, 242, 234, 0.62);
+
+  --gold: #d8b16a;
+  --gold-2: #f2d9a4;
+  --espresso: #1a0f0a;
+  --cream: #f7f2ea;
+  --beige: #e9ddc7;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+
+  --color-surface: var(--surface);
+  --color-surface-strong: var(--surface-strong);
+  --color-stroke: var(--stroke);
+  --color-stroke-strong: var(--stroke-strong);
+
+  --color-muted: var(--muted);
+  --color-muted-2: var(--muted-2);
+
+  --color-gold: var(--gold);
+  --color-gold-2: var(--gold-2);
+  --color-espresso: var(--espresso);
+  --color-cream: var(--cream);
+  --color-beige: var(--beige);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(1200px 800px at 15% 10%, rgba(216, 177, 106, 0.12), transparent 55%),
+    radial-gradient(900px 700px at 85% 30%, rgba(242, 217, 164, 0.08), transparent 60%),
+    linear-gradient(180deg, #060403 0%, #070504 45%, #050302 100%);
+  color: var(--foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, Segoe UI,
+    Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji",
+    "Segoe UI Emoji";
+}
+
+::selection {
+  background: rgba(216, 177, 106, 0.28);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
